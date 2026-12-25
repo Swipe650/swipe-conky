@@ -14,44 +14,53 @@
 				"image" : "~/.config/radiotray-ng/bookmark_icons/TalkRadio",
 				"name" : "TalkRadio",
 				"notifications" : false,
-				"url" : "http://radio.talkradio.co.uk/stream?ref=rf"
+				"url" : "https://talk.live.stream.broadcasting.news/stream"
 			},
 			{
 				"image" : "~/.config/radiotray-ng/bookmark_icons/timesradio",
 				"name" : "Times Radio",
-				"url" : "http://timesradio.wireless.radio/stream?ref=rf"
+				"url" : "https://times.live.stream.broadcasting.news/stream"
+			},
+			{
+				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/GBN.png",
+				"name" : "GB News",
+				"notifications" : false,
+				"url" : "http://listen-gbnews.sharp-stream.com/gbnews.mp3"
 			},
 			{
 				"image" : "~/.config/radiotray-ng/bookmark_icons/planrock",
 				"name" : "Planet Rock",
 				"notifications" : false,
-				"url" : "https://stream.on.revma.com/6wa52xb1pg0uv?direct=false"
+				"url" : "https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992"
 			},
 			{
 				"image" : "~/.config/radiotray-ng/bookmark_icons/rp",
 				"name" : "Radio Paradise",
+				"notifications" : false,
 				"url" : "https://stream.radioparadise.com/flacm"
 			},
 			{
 				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/rp",
-				"name" : "Radio Paradise Rock Mix",
-				"url" : "https://stream.radioparadise.com/rock-flacm"
+				"name" : "Radio Paradise Rock",
+				"notifications" : false,
+				"url" : "http://stream.radioparadise.com/rock-flacm"
+			},
+			{
+				"image" : "~/.config/radiotray-ng/bookmark_icons/rp",
+				"name" : "Radio Paradise Mellow",
+				"notifications" : false,
+				"url" : "http://stream.radioparadise.com/mellow-flacm"
 			},
 			{
 				"image" : "~/.config/radiotray-ng/bookmark_icons/pingrad",
 				"name" : "Pinguin Radio",
-				"url" : "http://pr320.pinguinradio.com/listen.pls"
+				"url" : "https://streams.pinguinradio.com/PinguinRadio320.mp3"
 			},
 			{
 				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/lbc_news",
 				"name" : "LBC News",
 				"notifications" : false,
 				"url" : "https://media-ssl.musicradio.com/LBCNewsUK?"
-			},
-			{
-				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/chilloutplus",
-				"name" : "Chillout Zone",
-				"url" : "https://chillout.zone/chillout_plus"
 			},
 			{
 				"image" : "~/.config/radiotray-ng/bookmark_icons/tc",
@@ -92,12 +101,12 @@
 			{
 				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/talksport",
 				"name" : "talkSPORT",
-				"url" : "http://radio.talksport.com/stream?aisGetOriginalStream=true"
+				"url" : "https://talksport.live.stream.broadcasting.news/stream?aisGetOriginalStream=true"
 			},
 			{
 				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/talksport2",
 				"name" : "talkSPORT 2",
-				"url" : "http://radio.talksport.com/stream2?awparams=platform:ts-web&amsparams=playerid:ts-web;"
+				"url" : "https://talksport.live.stream.broadcasting.news/stream2"
 			},
 			{
 				"name" : "KOZT",
@@ -106,56 +115,21 @@
 			{
 				"name" : "Greatest Hits Radio",
 				"url" : "http://edge-bauerall-01-gos2.sharp-stream.com/net2london.mp3"
-			}
-		]
-	},
-	{
-		"group" : "BBC",
-		"image" : "",
-		"stations" : 
-		[
-			{
-				"image" : "~/.config/radiotray-ng/bookmark_icons/5live",
-				"name" : "5live",
-				"url" : "http://as-hls-ww-live.akamaized.net/pool_904/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=320000.m3u8"
 			},
 			{
-				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/5livesportsextra",
-				"name" : "5 Live Sports Extra",
-				"url" : "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/ak/bbc_radio_five_live_sports_extra.m3u8"
+				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/radiostoke",
+				"name" : "BBC Radio Stoke",
+				"url" : "https://as-hls-ww.live.cf.md.bbci.co.uk/pool_34849862/live/ww/bbc_radio_stoke/bbc_radio_stoke.isml/bbc_radio_stoke-audio%3d96000.norewind.m3u8"
 			},
 			{
-				"image" : "~/.config/radiotray-ng/bookmark_icons//radio4",
-				"name" : "Radio 4",
-				"url" : "http://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm"
-			},
-			{
-				"image" : "~/.config/radiotray-ng/bookmark_icons/radio4extra",
-				"name" : "Radio 4 Extra",
-				"url" : "http://bbcmedia.ic.llnwd.net/stream/bbcmedia_radio4extra_mf_p"
-			},
-			{
-				"image" : "~/.config/radiotray-ng/bookmark_icons/radiostoke",
-				"name" : "Radio Stoke",
-				"url" : "http://open.live.bbc.co.uk/mediaselector/5/select/version/2.0/mediaset/http-icy-mp3-a/vpid/bbc_radio_stoke/format/pls.pls"
-			},
-			{
-				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/radio3",
-				"name" : "Radio 3 HQ",
-				"notifications" : true,
-				"url" : "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/uk/sbr_high/ak/bbc_radio_three.m3u8"
-			},
-			{
-				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/radio3",
-				"name" : "Radio 3",
-				"notifications" : true,
-				"url" : "http://bbcmedia.ic.llnwd.net/stream/bbcmedia_radio3_mf_p"
+				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/5live",
+				"name" : "BBC Radio 5 Live",
+				"url" : "http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3D128000.norewind.m3u8"
 			},
 			{
 				"image" : "/home/swipe/.config/radiotray-ng/bookmark_icons/bbcws",
 				"name" : "BBC World Service",
-				"notifications" : false,
-				"url" : "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
+				"url" : "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
 			}
 		]
 	},
