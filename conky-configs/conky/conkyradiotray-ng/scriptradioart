@@ -239,7 +239,8 @@ radiostoke='BBC Radio Stoke'
 bloomr='Bloomberg Radio'
 morow='Morow'
 not_playing='(not playing)'
-
+pingrad='Pinguin Radio'
+planrock='Planet Rock'
 station=${st}
 status=''
 rp='Radio Paradise'
@@ -307,6 +308,12 @@ case "$station" in
 ;;
     "$morow" )
         magick ~/.config/radiotray-ng/bookmark_icons/morow -resize 110 ~/.config/radiotray-ng/bookmark_icons/icon  
+;;
+    "$pingrad" )
+        magick ~/.config/radiotray-ng/bookmark_icons/pingrad -resize 110 ~/.config/radiotray-ng/bookmark_icons/icon  
+;;
+    "$planrock" )
+        magick ~/.config/radiotray-ng/bookmark_icons/planrock -resize 110 ~/.config/radiotray-ng/bookmark_icons/icon  
 ;;
     "$radio_paradise" )
         On_radioparadise
